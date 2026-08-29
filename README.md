@@ -4,6 +4,8 @@
 
 Vagas de empresas que ativamente contratam pessoas desenvolvedoras Clojure no Brasil. Quer anunciar uma vaga? Abra uma [issue](https://github.com/renatoalencar/clojure-empregos-brasil/issues).
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/clj-br/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 ## Vagas
 
 
